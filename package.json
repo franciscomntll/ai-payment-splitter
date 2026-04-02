@@ -1,0 +1,24 @@
+{
+  "name": "ai-payment-splitter",
+  "version": "1.0.0",
+  "description": "AI-powered payments CLI using Claude and Payabli",
+  "type": "module",
+  "main": "src/cli.js",
+  "bin": {
+    "paycli": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.82.0",
+    "axios": "^1.14.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.0",
+    "inquirer": "^13.3.2"
+  }
+}
