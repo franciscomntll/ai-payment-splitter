@@ -18,7 +18,6 @@
     "@anthropic-ai/sdk": "^0.82.0",
     "axios": "^1.14.0",
     "commander": "^14.0.3",
-    "dotenv": "^17.4.0",
-    "inquirer": "^13.3.2"
+    "dotenv": "^17.4.0"
   }
 }
